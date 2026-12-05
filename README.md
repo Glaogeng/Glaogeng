@@ -20,7 +20,7 @@ A WeChat mini-program for my gyms' real members:
 - **Personalized diet plans** — targets calculated per member, food data checked against the *China Food Composition Tables*
 - **Personalized training plans** — generated from each member's body, goals and injuries, with automatic injury avoidance
 - **Companion mode** — voice-guided workouts, set by set
-- **Coach mode** — on-device pose detection (WeChat VisionKit) scoring reps in real time with spoken corrections — **37 exercises** supported so far
+- **Coach mode** — on-device pose detection (WeChat VisionKit) scoring reps in real time with spoken corrections — **55 exercises** supported so far (37 fully scored; 18 fixed-machine exercises scored on depth and rhythm)
 - **876-exercise library** with Chinese names and form cues
 
 **Status:** live product, currently in real-user testing with members of both gyms.
